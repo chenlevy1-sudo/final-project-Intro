@@ -1,0 +1,13 @@
+GUI-Interface
+By activating the main menu, it is possible to select several players,
+to continue previous games by reading files, and playing against computer
+players and human players in the same window.
+
+A computer player with a strategy -
+A computer player who plays every game in which there are not enough players as
+defined by the user.
+The player will always prefer the longest move he can play, that is,
+with as many jumps as possible.
+The player will not move marbles that have been inserted into the corresponding
+'goal cells' to which all marbles must be moved to win. And when he has paths
+of the same length he will choose the path closest to his 'goal cells'.

@@ -1,0 +1,17 @@
+N. game:0
+ Number of Players: 2
+Players:
+Colour:B Player: 111
+Colour:R Player: computer_1
+
+Game Start
+Move_number: 0, 2026-05-04 12:21:18: Colour: B Player 111 made move (3, 15) -> (4, 14)
+Move_number: 0, 2026-05-04 12:21:18: Colour: R Player computer made move (13, 9) -> (12, 8)
+Move_number: 0, 2026-05-04 12:21:21: Colour: B Player 111 made move (3, 13) -> (5, 15)
+Move_number: 0, 2026-05-04 12:21:25: Colour: R Player computer made move (13, 13) -> (10, 6)
+Move_number: 0, 2026-05-04 12:21:28: Colour: B Player 111 made move (2, 14) -> (3, 13)
+Move_number: 0, 2026-05-04 12:21:28: Colour: R Player computer made move (13, 11) -> (12, 10)
+Move_number: 0, 2026-05-04 12:21:31: Colour: R Player computer made move (14, 10) -> (13, 9)
+Move_number: 0, 2026-05-04 12:21:33: Colour: B Player 111 made move (2, 12) -> (4, 10)
+Move_number: 0, 2026-05-04 12:21:39: Colour: B Player 111 made move (4, 10) -> (5, 11)
+Move_number: 0, 2026-05-04 12:21:39: Colour: R Player computer made move (15, 11) -> (12, 12)
